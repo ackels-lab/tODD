@@ -1,6 +1,7 @@
 # Parts and downloads
 
-[Download the working bill of materials](assets/BOM.xlsx). The table lists quantities for one eight-channel tODD; check them against the hardware revision before ordering. The reservoir bottle number is VWR 17929288.
+[Download the working bill of materials](assets/BOM.xlsx). <br>
+The table lists quantities for one eight-channel tODD.
 
 ## Bill of materials
 
@@ -49,10 +50,6 @@
 | Calibration flow sensor | Honeywell AWM5104VN | [RS 039-5213](https://de.rs-online.com/web/p/durchflusssensoren/0395213) | Honeywell / RS Components | 1 |
 | PID | Aurora miniPID | [miniPID200](https://aurorascientific.com/products/neuroscience/200b-minipid/) | Aurora Scientific | 1 |
 
-The nine Key Instruments flowmeters comprise one for each of the eight channels plus one for the carrier. The 3 m MINSTAC tube is sufficient for one complete tODD. Keep a Honeywell AWM5104VN flow sensor and an Aurora miniPID200 available in the lab for calibration; these instruments can be shared rather than purchased for every device.
-
-Links go to an item page when a verified product-specific destination is available. The Lee MINSTAC components link to the manufacturer's component family page because separate public SKU pages are not provided; other unlinked entries did not have a verifiable direct product page.
-
 ## Board files
 
 - [16xValve board BOM](assets/hardware/BOM_16xValve.csv)
@@ -69,5 +66,3 @@ Links go to an item page when a verified product-specific destination is availab
 - [Output holder](<assets/hardware/Output Holder.stl>)
 - [Valve-driver board mount](assets/hardware/Valve_driver_board_mount.stl)
 - [Valve cover](assets/hardware/Valves_cover_main.stl)
-
-The 3D files are STL mesh exports, not editable parametric CAD. Confirm model revision and fit against the actual hardware before printing; they do not replace dimensioned assembly drawings or a port-labelled pneumatic schematic.

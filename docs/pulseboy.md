@@ -1,17 +1,31 @@
 # Connect PulseBoy
 
-## Install and configure
+> **PulseBoy source code:** [Open the PulseBoy GitHub repository](https://github.com/ackels-lab/PulseBoy).
 
-1. Select the PulseBoy release paired with the hardware revision. Install it using the release's instructions and its supported Python and NI-DAQ driver versions. The reported setup uses Python 3.11, an NI-9403 module and a cDAQ-9174 chassis; the documentation site's Python environment is separate from the instrument software.
-2. In **Hardware**, select the digital-output device and configure its sample frequency, clock and trigger using the installed release's settings.
-3. Record the software release, Python and DAQ driver versions, output device and hardware revision with the setup.
-4. Complete the physical channel test below before saving or running an experimental Trial Bank.
+## Install PulseBoy
 
-Configure **Hardware** for the digital-output device, sample frequency, trigger and clock; **Global Parameters** for trial timing, randomization and blank-valve selection; **Experiment** for stimulus design; and **Data** for recording and storage. Interface labels can vary between releases.
+The public repository currently has no packaged release, installation guide or pinned dependency list. The steps below identify what to prepare, but a fresh install must use the exact environment validated by the lab.
+
+1. **Confirm the lab setup.** The reference configuration described in this manual uses Python 3.11, an NI-9403 module and a cDAQ-9174 chassis. The PulseBoy repository does not state supported Python or NI-DAQmx versions, so use versions confirmed to work with the lab's hardware.
+2. **Install NI software.** Install a compatible NI-DAQmx driver for the cDAQ chassis and NI-9403 module. Confirm that the chassis and module are recognised in NI Measurement & Automation Explorer (NI MAX).
+3. **Get the source code.** Clone the repository or download its source from GitHub:
+
+   ```text
+   git clone https://github.com/ackels-lab/PulseBoy.git
+   ```
+
+4. **Prepare the Python environment.** The current GUI entry point imports `PyQt5`, `numpy`, `PyPulse` and `daqface.DAQ`. The repository does not pin or install these dependencies, and its source contains developer-specific Windows paths for external code. Use the lab-validated package versions and ensure those external modules resolve before launch; a clean clone is not yet a reproducible installation.
+5. **Launch the GUI.** From the repository folder, run `python Controllers/main.py`. Record the repository commit, Python version, dependency versions, NI-DAQmx version, output device and hardware revision used.
+
+The software repository is separate from the Python environment used to build or preview this documentation.
+
+## Configure hardware
+
+In **Hardware**, select the digital-output device and configure its sample frequency, clock and trigger using the installed release's settings. Configure **Global Parameters** for trial timing, randomization and blank-valve selection; **Experiment** for stimulus design; and **Data** for recording and storage. Interface labels can vary between releases. Complete the physical channel test below before saving or running an experimental Trial Bank.
 
 ## Map and test channels
 
-1. Record each reservoir, valve, PCB output and digital output in a channel map.
+1. Record each odour bottle, valve, PCB output and digital output in a channel map.
 2. In PulseBoy's valve configuration, select the outputs used by the setup. Assign blank channels to their odour partners and record any auxiliary TTL outputs. The supplied board BOM labels 16 valve connectors `VALVE0`–`VALVE15`; map them to the actual valves by testing each output rather than assuming matching numbering.
 3. Preview a single-channel command. Check which outputs are active at baseline, during delivery and after the trial. Briefly actuate one valve at a time and verify the physical channel.
 4. Save the verified mapping with the setup record. For externally triggered protocols, record the trigger and valve command using the acquisition system before measuring odour timing.
@@ -28,4 +42,4 @@ Import the plume's temporal activation sequence from a MATLAB `.mat` file. Check
 
 If pulse shattering is enabled, record its frequency and duty cycle separately from the plume sequence. Values of 100–500 Hz and 50% duty cycle are examples, not validated defaults. Check the executed valve edges, repeat the replay to compare command timing, and record the PID response on the same time base.
 
-The [PulseBoy repository](https://github.com/ackels-lab/PulseBoy2) contains the software. Record the installed release and verify the actual device mapping, trigger settings and blank behavior on the connected hardware.
+Record the installed PulseBoy commit and verify the actual device mapping, trigger settings and blank behavior on the connected hardware.

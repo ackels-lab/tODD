@@ -4,7 +4,7 @@ Calibrate the assembled device in the same outlet geometry that will be used in 
 
 ## 1. Inlet and carrier settings
 
-1. Record the device revision, reservoir and valve map, outlet tubing material/inner diameter/length, reservoir contents, flow sensor and PID models, and the date.
+1. Record the device revision, odour-bottle and valve map, outlet tubing material/inner diameter/length, odour-bottle contents, flow sensor and PID models, and the date.
 2. Position the outlet and flow sensor as they will be used during the experiment. Check the air path and fittings for leaks using the approved lab procedure.
 3. Set the inlet pressure to approximately **0.05 MPa**. The reported operating range for the reference configuration is **0.04–0.06 MPa**; confirm that this applies to the fitted hardware revision. The reference carrier flow is approximately **0.2 L/min**. Record the gauge reference and reading, then measure the actual carrier flow.
 4. Record the measurement geometry and sensor range/response time. Keep this configuration unchanged during channel matching and the reference-pulse recording.
@@ -14,7 +14,7 @@ Calibrate the assembled device in the same outlet geometry that will be used in 
 1. Connect the calibrated flow sensor at the documented outlet measurement point. Keep the outlet tubing and sensor position unchanged throughout calibration; record the sensor and averaging window.
 2. Load the calibration Trial Bank for the installed PulseBoy version. Use ten **100 ms** pulses with **500 ms inter-pulse intervals**, as in the reference procedure. Record how the installed Trial Bank implements the interval.
 3. Keep carrier flow and measurement geometry fixed. Run the sequence on each valve individually and record its measured flow.
-4. Adjust the manual regulator for each odour reservoir, repeating the measurement after each adjustment. Measure its paired blank with the same sequence and metric, then adjust the blank flow until it is comparable to the odour flow.
+4. Adjust the manual regulator for each odour bottle, repeating the measurement after each adjustment. Measure its paired blank with the same sequence and metric, then adjust the blank flow until it is comparable to the odour flow.
 5. Repeat for every odour/blank pair. Record the individual flows, blank fill, regulator settings and flow difference; do not change the carrier setting while matching channels.
 6. Test complementary switching with the blank supplying the baseline stream and the odour channel replacing it during each pulse. Record outlet flow in both states and repeat measurements after any adjustment.
 7. Apply the lab's documented flow-match criterion, taking sensor accuracy and response time into account. If no criterion has been approved, record the measured difference and leave the pair unqualified rather than calling it matched.
@@ -34,4 +34,4 @@ The repository does not yet include a completed calibration Trial Bank or a meas
 
 Before each experiment session, run the reference Trial Bank with the same outlet geometry, channel pair, detector position and acquisition settings as the saved reference. Confirm that each valve command produces a PID response and that the baseline returns between pulses. Save the new command and PID trace with the session record; investigate a missing response, changed pulse shape or unstable baseline before collecting experimental data.
 
-Repeat the channel-by-channel flow calibration after changing the pressure or fluidic configuration, replacing a valve, reservoir, screen or tubing, changing the outlet geometry, or when flow or PID output changes. No calendar-based interval is specified; agree and record one for the laboratory's use.
+Repeat the channel-by-channel flow calibration after changing the pressure or fluidic configuration, replacing a valve, odour bottle, screen or tubing, changing the outlet geometry, or when flow or PID output changes. No calendar-based interval is specified; agree and record one for the laboratory's use.

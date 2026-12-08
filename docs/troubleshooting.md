@@ -1,16 +1,16 @@
 # Maintenance and troubleshooting
 
-## Reservoir use and changeover
+## Odour bottle use and changeover
 
-Prepare each reservoir using the validated recipe for its odorant. Record the liquid dilution, solvent, fill amount and preparation date; check the reservoir level before a run and replace the preparation according to its approved use period. Do not top up an existing preparation with a different concentration.
+Prepare each odour bottle using the validated recipe for its odorant. Record the liquid dilution, solvent, fill amount and preparation date; check the liquid level before a run and replace the preparation according to its approved use period. Do not top up an existing preparation with a different concentration.
 
-Where possible, keep a reservoir and fluid path assigned to each odorant or concentration range. Between experiments, flush the fluid paths with odour-free air; use a solvent control only when it is appropriate for the odorant and compatible with the wetted materials. Check the PID baseline and run the paired blank before loading a new odorant. If the signal remains above the clean-air baseline, continue the approved flush and inspect the reservoir, screen and tubing before proceeding.
+Where possible, keep an odour bottle and fluid path assigned to each odorant or concentration range. Between experiments, flush the fluid paths with odour-free air; use a solvent control only when it is appropriate for the odorant and compatible with the wetted materials. Check the PID baseline and run the paired blank before loading a new odorant. If the signal remains above the clean-air baseline, continue the approved flush and inspect the odour bottle, screen and tubing before proceeding.
 
-The supplied documents do not specify reservoir fill limits, replenishment intervals, cleaning agents or purge durations. Establish these values for each odorant and document them in the lab's validated preparation procedure.
+The supplied documents do not specify maximum odour-bottle fill volumes, replenishment intervals, cleaning agents or purge durations. Establish these values for each odorant and document them in the lab's validated preparation procedure.
 
 ## Recalibration and maintenance
 
-Repeat channel flow calibration after changing the pressure or fluidic configuration, replacing a valve, reservoir, screen or tubing, changing the outlet geometry, or when flow or PID output changes. Inspect tubing and fittings for damage, blockage or persistent odorant carry-over; replace compromised tubing and recheck flow after replacement.
+Repeat channel flow calibration after changing the pressure or fluidic configuration, replacing a valve, odour bottle, screen or tubing, changing the outlet geometry, or when flow or PID output changes. Inspect tubing and fittings for damage, blockage or persistent odorant carry-over; replace compromised tubing and recheck flow after replacement.
 
 Extended or high-frequency valve operation can warm the valves. Break long or rapid runs with cooling pauses; do not treat the single-pulse calibration as a continuous-duty rating. A maximum temperature, duty cycle and cooling interval have not been established for this build.
 
@@ -18,9 +18,9 @@ Extended or high-frequency valve operation can warm the valves. Break long or ra
 
 | Observation | Checks |
 | --- | --- |
-| Weak or absent PID response | Confirm the selected odour channel, valve actuation, reservoir contents, carrier flow, outlet route and PID settings. Compare against the reference pulse. |
+| Weak or absent PID response | Confirm the selected odour channel, valve actuation, odour-bottle contents, carrier flow, outlet route and PID settings. Compare against the reference pulse. |
 | Variable outlet flow | Check inlet pressure, fittings for leaks, regulator settings and flow-sensor placement. Repeat the measurement without changing carrier flow. |
-| Residual PID signal or suspected contamination | Run the paired blank and clean-air flush. Check the reservoir, screen and tubing; do not load a new odorant until the PID baseline is stable. |
+| Residual PID signal or suspected contamination | Run the paired blank and clean-air flush. Check the odour bottle, screen and tubing; do not load a new odorant until the PID baseline is stable. |
 | Slow onset or recovery | Compare outlet tubing length and inner diameter, detector position and aspiration with the reference setup. Check for carry-over and confirm carrier flow. |
 | Valve does not actuate | Check the command at the output, physical channel map and valve connection. Switch off the 24 V supply before inspecting or reconnecting wiring. |
 | Unstable PID baseline | Check the clean-air baseline, carrier stability, detector position and aspiration. Compare with the saved reference trace. |

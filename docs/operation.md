@@ -2,11 +2,11 @@
 
 For each protocol, map the logical channels to the physical device, preview the outputs and check delivery with the detector at the outlet. Save the configured trial and record its name, software version and any changes. Verify flow compensation after changing channels or stimulus patterns.
 
-The [PulseBoy repository](https://github.com/ackels-lab/PulseBoy2) contains the software but does not publish named, versioned Trial Bank files. The procedures below describe what to configure and verify; they are not ready-to-load banks. Compare the digital command with a measured outlet signal because a command preview alone does not verify chemical delivery.
+The [PulseBoy repository](https://github.com/ackels-lab/PulseBoy) includes example Trial Banks. Check their channel assignments and settings against the installed software and hardware before use. The procedures below describe what to configure and verify; compare the digital command with a measured outlet signal because a command preview alone does not verify chemical delivery.
 
 ## Concentration and channel assignment
 
-Where possible, dedicate reservoir and valve paths to individual odorants or concentration ranges, especially when switching between conditions with large concentration differences. Pair each odour path with a blank path. Use liquid-phase dilution for broad concentration changes and adjust air-phase dilution through the odour/blank flow balance for finer changes, within the stable operating range of the flow paths. The carrier stream also dilutes the delivered stimulus. Record the liquid dilution as the preparation concentration; use the PID to measure the delivered output.
+Where possible, dedicate odour bottles and valve paths to individual odorants or concentration ranges, especially when switching between conditions with large concentration differences. Pair each odour path with a blank path. Use liquid-phase dilution for broad concentration changes and adjust air-phase dilution through the odour/blank flow balance for finer changes, within the stable operating range of the flow paths. The carrier stream also dilutes the delivered stimulus. Record the liquid dilution as the preparation concentration; use the PID to measure the delivered output.
 
 ## Single pulses and trains
 
