@@ -12,6 +12,7 @@ The public repository currently has no packaged release, installation guide or p
 
    ```text
    git clone https://github.com/ackels-lab/PulseBoy.git
+   cd PulseBoy
    ```
 
 4. **Prepare the Python environment.** The current GUI entry point imports `PyQt5`, `numpy`, `PyPulse` and `daqface.DAQ`. The repository does not pin or install these dependencies, and its source contains developer-specific Windows paths for external code. Use the lab-validated package versions and ensure those external modules resolve before launch; a clean clone is not yet a reproducible installation.
