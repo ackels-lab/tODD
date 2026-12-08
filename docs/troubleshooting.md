@@ -10,20 +10,20 @@ The supplied documents do not specify maximum odour-bottle fill volumes, repleni
 
 ## Recalibration and maintenance
 
-Repeat channel flow calibration after changing the pressure or fluidic configuration, replacing a valve, odour bottle, screen or tubing, changing the outlet geometry, or when flow or PID output changes. Inspect tubing and fittings for damage, blockage or persistent odorant carry-over; replace compromised tubing and recheck flow after replacement.
+Repeat channel flow calibration after changing the pressure or fluidic configuration, replacing a valve, odour bottle, screen or tubing, changing the outlet geometry, or when flow or PID output changes. Inspect tubing and fittings for damage, blockage or persistent odorant carry-over; replace compromised tubing and recheck flow after replacement. For a routine session check, use the fixed reference geometry and pulse described in [Calibrate and verify](calibration.md). If the detector cannot remain in that position, run the check before moving the outlet or detector so the trace remains comparable.
 
-Extended or high-frequency valve operation can warm the valves. Break long or rapid runs with cooling pauses; do not treat the single-pulse calibration as a continuous-duty rating. A maximum temperature, duty cycle and cooling interval have not been established for this build.
+Extended or high-frequency valve operation can warm the valves. The public build materials do not establish a maximum run duration, duty cycle, temperature or cooling interval. Do not treat the single-pulse calibration as a continuous-duty rating; record the pattern and duration actually used and allow the valves to cool if they become warm.
 
 ## Troubleshooting
 
 | Observation | Checks |
 | --- | --- |
-| Weak or absent PID response | Confirm the selected odour channel, valve actuation, odour-bottle contents, carrier flow, outlet route and PID settings. Compare against the reference pulse. |
+| Weak or absent PID response | Confirm the selected odour channel against the verified channel map, valve actuation, odour-bottle contents, carrier flow, outlet route and PID settings. Compare against the reference pulse using the same detector geometry. |
 | Variable outlet flow | Check inlet pressure, fittings for leaks, regulator settings and flow-sensor placement. Repeat the measurement without changing carrier flow. |
 | Residual PID signal or suspected contamination | Run the paired blank and clean-air flush. Check the odour bottle, screen and tubing; do not load a new odorant until the PID baseline is stable. |
 | Slow onset or recovery | Compare outlet tubing length and inner diameter, detector position and aspiration with the reference setup. Check for carry-over and confirm carrier flow. |
 | Valve does not actuate | Check the command at the output, physical channel map and valve connection. Switch off the 24 V supply before inspecting or reconnecting wiring. |
 | Unstable PID baseline | Check the clean-air baseline, carrier stability, detector position and aspiration. Compare with the saved reference trace. |
 | Outlet flow changes during switching | Verify complementary odour/blank commands and measure both states with the same sensor and time window. Check the carrier setting and fittings. |
-| Unexpected timing or jitter | Record trigger, valve command and PID trace on one time base. Check the configured output path and downstream geometry. |
+| Unexpected timing or jitter | Record trigger, valve command and PID trace on one time base. Check the configured output path and downstream geometry. Separate command timing from chemical onset and PID response time. |
 | Example Trial Bank cannot be loaded | Check its PulseBoy release, dependencies and channel assignments against the installed version. |

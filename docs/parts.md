@@ -1,11 +1,12 @@
 # Parts and downloads
 
-[Download the working bill of materials](assets/BOM.xlsx). <br>
-The table lists quantities for one eight-channel tODD.
+The parts list describes the eight-valve build. It uses a 16-output driver board, but only eight valves are listed for installation. When every odour line has a complementary blank line, eight installed valves make four odour/blank pairs and therefore four independently selectable odour channels.
+
+The [downloadable procurement worksheet](assets/BOM.xlsx) is the source purchasing list, not an installed-quantity schedule. Its listed counts include stock and spares. For the eight-valve build, install eight valves, eight odour bottles, eight flow regulators and nine Key Instruments flowmeters (eight channels plus carrier); the worksheet lists 40 bottles, 10 regulators and 10 flowmeters. Keep the remaining stock as spares. The Honeywell flow sensor and Aurora miniPID200 are shared calibration instruments, not installed components.
 
 ## Bill of materials
 
-| Part | Model | Part number | Manufacturer / distributor | Quantity per device |
+| Part | Model | Part number | Manufacturer / distributor | Quantity listed |
 | --- | --- | --- | --- | ---: |
 | VHS valves | VHS series | [INKX0508200A](https://www.theleeco.com/product/molded-port-outlet-vhs-series-solenoid-valve/) | The Lee Company | 8 |
 | MINSTAC 3-boss manifold | MINSTAC | [TMMA3203950Z](https://www.theleeco.com/tubing-components/) | The Lee Company | 2 |
@@ -16,11 +17,11 @@ The table lists quantities for one eight-channel tODD.
 | Ferrule | MINSTAC | [TMBA3202910Z](https://www.theleeco.com/tubing-components/) | The Lee Company | 24 |
 | Collet sleeve | MINSTAC | [TMCA3202030Z](https://www.theleeco.com/tubing-components/) | The Lee Company | 24 |
 | Coupling screw | MINSTAC | [TMAA3202079Z](https://www.theleeco.com/tubing-components/) | The Lee Company | 24 |
-| Channel and carrier flowmeters | 25102A13BVBN | [RS 198-2981](https://de.rs-online.com/web/p/durchflusssensoren/1982981) | Key Instruments / RS Components | 9 |
+| Channel and carrier flowmeters | 25102A13BVBN | [RS 198-2981](https://de.rs-online.com/web/p/durchflusssensoren/1982981) | Key Instruments / RS Components | 9 installed; 1 spare |
 | Thread adapter | Legris 3175 04 10 | [RS 812-235](https://uk.rs-online.com/web/p/pneumatic-fittings/0812235) | Legris / RS Components | 18 |
 | 10-32 screw | RS PRO | RS 245-4839 | RS PRO / RS Components | 18 |
 | O-ring | RS PRO silicone | [RS 527-9835](https://no.rs-online.com/web/p/gaskets-o-rings/5279835) | RS PRO / RS Components | 8 |
-| Flow regulator | SMC AS1211F-M5-04 | [RS 721-3512](https://au.rs-online.com/web/p/pneumatic-function-fittings/7213512) | SMC / RS Components | 10 |
+| Flow regulator | SMC AS1211F-M5-04 | [RS 721-3512](https://au.rs-online.com/web/p/pneumatic-function-fittings/7213512) | SMC / RS Components | 8 installed; 2 spares |
 | 4 mm PU tube | SMC TUS0425BU-20 | [RS 744-0777](https://uk.rs-online.com/web/p/air-hoses/7440777) | SMC / RS Components | 1 |
 | 6 mm PU tube | SMC TUH0604B-20 | [RS 843-5182](https://th.rs-online.com/web/p/air-hoses/8435182) | SMC / RS Components | 1 |
 | SMC water separator | SMC AME250C-F03B | RS 254-8084 | SMC / RS Components | 1 |
@@ -34,8 +35,8 @@ The table lists quantities for one eight-channel tODD.
 | 3/8 in to 6 mm connector | SMC KQ2H06-G03A | RS 917-1007 | SMC / RS Components | 2 |
 | Crimp terminal | — | RS 467-598 | RS Components | 16 |
 | Connector housing | Molex 22-01-2021 | RS 679-5287 | Molex / RS Components | 8 |
-| Odour bottle | VWR dropper bottle | [17929288](https://www.vwr.com/de/en/product/17929288/vwr-tropfflaschen) | VWR | 40 |
-| Bottle cap | — | 103571 | Glas-Kunststoff | 40 |
+| Odour bottle | VWR dropper bottle | [17929288](https://www.vwr.com/de/en/product/17929288/vwr-tropfflaschen) | VWR | 8 installed; 32 in stock |
+| Bottle cap | — | 103571 | Glas-Kunststoff | 8 installed; 32 in stock |
 | cDAQ chassis | CompactDAQ | [cDAQ-9174](https://www.ni.com/en/shop/hardware/compactdaq-chassis/model-cdaq-9174) | National Instruments | 2 |
 | DIO module | Digital I/O | [NI-9402](https://www.ni.com/en/shop/hardware/digital-i-o/model-ni-9402) | National Instruments | 2 |
 | Valve-driver DIO module | Digital I/O | [NI-9403](https://www.ni.com/en/shop/hardware/digital-i-o/model-ni-9403) | National Instruments | 1 |
@@ -47,8 +48,27 @@ The table lists quantities for one eight-channel tODD.
 | Clamping fork | Metric clamping fork | [CF125C/M](https://www.thorlabs.com/item/CF125C_M) | Thorlabs | 4 |
 | Articulated arm | — | 1528133 | Conrad | 1 |
 | D-sub cable (valve driver to module) | ACT | AK4245 | Conrad | 1 |
-| Calibration flow sensor | Honeywell AWM5104VN | [RS 039-5213](https://de.rs-online.com/web/p/durchflusssensoren/0395213) | Honeywell / RS Components | 1 |
-| PID | Aurora miniPID | [miniPID200](https://aurorascientific.com/products/neuroscience/200b-minipid/) | Aurora Scientific | 1 |
+| Calibration flow sensor | Honeywell AWM5104VN | [RS 039-5213](https://de.rs-online.com/web/p/durchflusssensoren/0395213) | Honeywell / RS Components | 1 shared instrument |
+| PID | Aurora miniPID200 | [miniPID200](https://aurorascientific.com/products/neuroscience/200b-minipid/) | Aurora Scientific | 1 shared instrument |
+
+The pressure regulator and gauge counts are both two. The released files do not show where the second pair connects; see the assembly release note before plumbing the device. The device count for these parts is not a substitute for a port-labelled pneumatic drawing.
+
+## 3D print files
+
+Suggested print quantities for the eight-valve layout are below. The five-slot holder count follows from the nine installed flowmeters; the four-channel holder counts follow from the eight valve lines.
+
+| File | Print quantity |
+| --- | ---: |
+| [Base holder](assets/hardware/Base_holder230_V1.stl) | 1 |
+| [Flowmeter holder, five slots](assets/hardware/Flowmeter_holder_5slot_thicker.stl) | 2 |
+| [Lid bracket, 23012024](assets/hardware/Lid_Bracket_23012024.stl) | 8* |
+| [Four-channel lid bracket holder](assets/hardware/Lid_bracket_holder4ch.stl) | 2 |
+| [Four-channel manifold holder](<assets/hardware/Manifold holder4ch.stl>) | 2 |
+| [Output holder](<assets/hardware/Output Holder.stl>) | 1 |
+| [Valve-driver board mount](assets/hardware/Valve_driver_board_mount.stl) | 1 |
+| [Valve cover](assets/hardware/Valves_cover_main.stl) | 1 |
+
+*The public parts list does not state whether the lid bracket is a per-bottle part. Eight is the required count only if one bracket is used for each installed bottle; check one assembled holder before printing the full set.*
 
 ## Board files
 
@@ -56,13 +76,6 @@ The table lists quantities for one eight-channel tODD.
 - [16xValve pick-and-place file](assets/hardware/PickAndPlace_16xValve.csv)
 - [16xValve Gerber and drill files](assets/hardware/Gerber_16xValve.zip)
 
-## 3D print files
+The board BOM identifies 16 driver channels and connectors `VALVE0` through `VALVE15`; it does not provide the D-sub pin-to-DAQ-line map. The released hardware bundle contains no board schematic or wiring table, so do not assume that `VALVE0` maps to digital line 0.
 
-- [Base holder](assets/hardware/Base_holder230_V1.stl)
-- [Flowmeter holder](assets/hardware/Flowmeter_holder_5slot_thicker.stl)
-- [Lid bracket, 23012024](assets/hardware/Lid_Bracket_23012024.stl)
-- [Four-channel lid bracket holder](assets/hardware/Lid_bracket_holder4ch.stl)
-- [Four-channel manifold holder](<assets/hardware/Manifold holder4ch.stl>)
-- [Output holder](<assets/hardware/Output Holder.stl>)
-- [Valve-driver board mount](assets/hardware/Valve_driver_board_mount.stl)
-- [Valve cover](assets/hardware/Valves_cover_main.stl)
+The assembly illustration is a layout overview, not a revision-labelled pneumatic or electrical schematic. It does not resolve the second regulator/gauge pair or the board-to-DAQ connections.
