@@ -1,0 +1,13 @@
+site_name: tODD construction and operating manual
+site_description: Build, calibrate and operate the temporal Odour Delivery Device.
+strict: true
+theme:
+  name: mkdocs
+nav:
+  - Start here: index.md
+  - Parts and release files: parts.md
+  - Assemble the device: assembly.md
+  - Connect PulseBoy: pulseboy.md
+  - Calibrate and verify: calibration.md
+  - Run stimuli: operation.md
+  - Maintenance and troubleshooting: troubleshooting.md
