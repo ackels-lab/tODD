@@ -1,18 +1,18 @@
-# tODD manual source
+# tODD Assembly and Operating Manual
 
-This draft draws on the Assembly Manual_TA.docx, BOM.xlsx and the 8 December 2026 tODD manuscript. The supplied assembly diagrams and working BOM are included. See RELEASE_CHECKS.md for discrepancies and release inputs.
+This manual draws on the assembly document, working bill of materials and tODD methods manuscript. The [tODD GitHub repository](https://github.com/ackels-lab/tODD) contains the manual and release files.
 
 ## Preview
 
 From this directory:
 
 ```sh
-python -m venv .venv
-.venv/bin/python -m pip install -r requirements.txt
-.venv/bin/python -m mkdocs serve
+py -m venv .venv
+.venv\Scripts\python.exe -m pip install -r requirements.txt
+.venv\Scripts\python.exe -m mkdocs serve
 ```
 
-On Windows use `.venv\Scripts\python.exe` in the last two commands. To validate the site, run `python -m mkdocs build --strict` with the environment active.
+Open [http://127.0.0.1:8000](http://127.0.0.1:8000) in a browser while the server is running. Stop it with Ctrl+C. To validate the site, run `.venv\Scripts\python.exe -m mkdocs build --strict`.
 
 ## Publish from GitHub
 

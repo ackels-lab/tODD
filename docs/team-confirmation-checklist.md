@@ -1,0 +1,18 @@
+# Team confirmation checklist
+
+Confirm these items against the device and supplied documents before treating the affected steps as build specifications.
+
+| Page and exact steps | Confirm before release |
+| --- | --- |
+| [Parts and downloads](parts.md) bill of materials | For the eight-channel version, use nine Key Instruments 25102A13BVBN flowmeters (RS 198-2981): one per channel plus one for the carrier. Keep one Honeywell AWM5104VN and one Aurora miniPID200 available for shared calibration. Verify the MEAN WELL GST25E24-P1J supply (RS 117-6181) matches the board connector, polarity and current requirements. |
+| [Assemble the device](assembly.md) §1 steps 1–5; §3 steps 1–4 | Supply port-labelled pneumatic, reservoir/manifold and outlet drawings or photographs cross-referenced to the BOM and matching STL files. Confirm the installed air routing, pressure reference, flowmeter placement on each channel and the carrier, fittings, tubing inner diameter/length and mounting details. Verify each STL against the actual hardware revision. |
+| [Assemble the device](assembly.md) §2 steps 1–5 | Use VWR 17929288 bottles; lid/adapter fit and working fill volume are confirmed. Confirm maximum fill volume, preparation/solvent procedure, replacement interval and blank fill; the workbook lists cap 103571. Establish a channel assignment plan for odorants and concentration ranges. |
+| [Assemble the device](assembly.md) §4 steps 1–4 | The 16xValve board BOM lists 16 DRV104PWP drivers and connectors `VALVE0`–`VALVE15`; it also identifies the DC jack `DC1`, 37-pin D-sub `DSUB1` and SMA connectors `RF1`–`RF4`. Confirm supply polarity/current rating, D-sub and valve pinout, SMA signal assignments, trigger routing and DAQ module allocation from the board wiring documentation. |
+| [Calibrate and verify](calibration.md) §1 steps 2–4 | Confirm the 0.04–0.06 MPa reference pressure range and approximately 0.2 L/min carrier setting apply to the fitted revision. Confirm the gauge reference and actual operating settings. |
+| [Calibrate and verify](calibration.md) §2 steps 1–7 | Specify the flow-match metric and acceptable tolerance, measurement point/window, sensor range/response time and required blank fill. Confirm the installed Trial Bank implements the stated ten 100 ms pulses with 500 ms inter-pulse intervals. |
+| [Calibrate and verify](calibration.md) §3 steps 1–6; §4 | Add the versioned reference Trial Bank, detector/acquisition settings and measured paired command/PID trace. Confirm pulse repeatability and baseline-recovery criteria and set a calendar-based recalibration interval. |
+| [Connect PulseBoy](pulseboy.md) Install and configure steps 1–4; Map and test channels steps 1–4 | Record and test one complete reservoir-to-valve-to-PCB-to-software mapping. Confirm the compatible Python/DAQ driver, output device, sample rate, trigger/clock settings and blank inversion behavior. |
+| [Run stimuli](operation.md) all protocol sections | Publish named, versioned Trial Banks with matching links. Verify the plume `.mat` structure, `target_max` behavior, shattering settings and trigger/TTL outputs in the installed software. |
+| [Maintenance and troubleshooting](troubleshooting.md) all sections | Approve the odorant-specific preparation, solvent compatibility, flushing/cleaning and carry-over acceptance procedure. Set reservoir replenishment guidance, tubing/screen replacement criteria, and valve temperature, duty-cycle and cooling limits. |
+
+The repository contains a PDF assembly manual rather than the editable Word document. Confirm that the PDF is the current revision before using it to resolve these items.

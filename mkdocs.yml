@@ -1,13 +1,17 @@
-site_name: tODD construction and operating manual
+site_name: tODD Assembly and Operating Manual
 site_description: Build, calibrate and operate the temporal Odour Delivery Device.
 strict: true
 theme:
-  name: mkdocs
+  name: readthedocs
+extra_css:
+  - assets/manual.css
+exclude_docs: |
+  team-confirmation-checklist.md
 nav:
-  - Start here: index.md
-  - Parts and release files: parts.md
+  - Parts and downloads: parts.md
   - Assemble the device: assembly.md
   - Connect PulseBoy: pulseboy.md
   - Calibrate and verify: calibration.md
   - Run stimuli: operation.md
   - Maintenance and troubleshooting: troubleshooting.md
+  - GitHub repository: https://github.com/ackels-lab/tODD
