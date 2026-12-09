@@ -1,21 +1,33 @@
-# tODD Assembly and Operating Manual
+# tODD: Temporal Odour Delivery Device
 
-This manual draws on the assembly document, working bill of materials and tODD methods manuscript. The [tODD GitHub repository](https://github.com/ackels-lab/tODD) contains the manual and release files.
+The temporal Odour Delivery Device (tODD) is a modular, multi-channel olfactometer for delivering odour stimuli with controlled timing. Fast-switching valves, short delivery paths and paired odour/blank channels support brief pulses, pulse trains and more complex temporal patterns. The system can also be synchronised with external equipment.
 
-## Preview
+## Build and use tODD
 
-From this directory:
+The [tODD Construction and Operating Manual](https://todd-construction-and-operating-manual.readthedocs.io/en/latest/) gives the assembly, channel-mapping, calibration, stimulus and maintenance procedures. Its source and supporting release files are in [`docs/`](docs/).
 
-```sh
-py -m venv .venv
-.venv\Scripts\python.exe -m pip install -r requirements.txt
-.venv\Scripts\python.exe -m mkdocs serve
-```
+Start with the manual to identify the hardware revision, assemble the air and odour paths, map the valves to PulseBoy outputs, and calibrate delivery at the outlet. The public [PulseBoy repository](https://github.com/ackels-lab/PulseBoy) contains the control software and example Trial Banks.
 
-Open [http://127.0.0.1:8000](http://127.0.0.1:8000) in a browser while the server is running. Stop it with Ctrl+C. To validate the site, run `.venv\Scripts\python.exe -m mkdocs build --strict`.
+## What's in this repository
 
-## Publish from GitHub
+- [`docs/`](docs/): manual source, bill of materials, hardware files and assembly/calibration resources.
+- [`Assembly Manual.pdf`](Assembly%20Manual.pdf): source assembly document.
+- [`readthedocs.yaml`](readthedocs.yaml) and [`mkdocs.yml`](mkdocs.yml): configuration for building the manual.
 
-Put the contents of this directory in the root of the documentation repository, including the hidden `.readthedocs.yaml` file. Import that repository in Read the Docs and check the first build. Keep PulseBoy and the example Trial Banks in the software repository and link the appropriate tagged release from the manual. If the team prefers a single repository, merge these files into it and resolve any existing `docs/` or configuration paths before importing.
+The manual is published separately on Read the Docs; the GitHub repository remains the source for its documentation and associated release files.
 
-For the paper, cite the matching documentation version once the hardware and software revisions have been confirmed. Replace the marked release references before promoting the public version.
+## Paper
+
+The methods paper describes the design, calibration and performance of tODD:
+
+> Amirreza Gholivand, Andrew Erskine, Tom Warner, Anantu Sunil, Shambhavi Phadnis, Athil Altaf Aliyam, Martin Strube-Bloss, Markus Rothermel, Andreas Schaefer and Tobias Ackels. *tODD: An odour delivery platform with precise temporal control and external synchronisation.*
+
+**Preprint:** bioRxiv link to be added when the preprint is public.
+
+## Institutions and project context
+
+The original valve-driver design was developed by the Electronics Workshop at the Francis Crick Institute. Subsequent tODD development and standardisation took place in Project Z1 of the German Research Foundation (DFG) Research Unit MODOLFOR (FOR 5424), involving collaborating rodent and insect laboratories. The authors' individual institutional affiliations and the complete citation should follow the final paper.
+
+## Citing the project
+
+For a description of the device in a manuscript, cite the tODD methods paper and link to both the [source repository](https://github.com/ackels-lab/tODD) and the [construction and operating manual](https://todd-construction-and-operating-manual.readthedocs.io/en/latest/). Add the final preprint or publication DOI when available.
