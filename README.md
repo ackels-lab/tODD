@@ -4,17 +4,9 @@ The temporal Odour Delivery Device (tODD) is a modular, multi-channel olfactomet
 
 ## Build and use tODD
 
-The [tODD Construction and Operating Manual](https://todd-construction-and-operating-manual.readthedocs.io/en/latest/) gives the assembly, channel-mapping, calibration, stimulus and maintenance procedures. Its source and supporting release files are in [`docs/`](docs/).
+The [tODD Construction and Operating Manual](https://todd-manual.readthedocs.io/) gives the assembly, channel-mapping, calibration, stimulus and maintenance procedures. Its source and supporting release files are in [`docs/`](docs/).
 
 Start with the manual to identify the hardware revision, assemble the air and odour paths, map the valves to PulseBoy outputs, and calibrate delivery at the outlet. The public [PulseBoy repository](https://github.com/ackels-lab/PulseBoy) contains the control software and example Trial Banks.
-
-## What's in this repository
-
-- [`docs/`](docs/): manual source, bill of materials, hardware files and assembly/calibration resources.
-- [`Assembly Manual.pdf`](Assembly%20Manual.pdf): source assembly document.
-- [`readthedocs.yaml`](readthedocs.yaml) and [`mkdocs.yml`](mkdocs.yml): configuration for building the manual.
-
-The manual is published separately on Read the Docs; the GitHub repository remains the source for its documentation and associated release files.
 
 ## Paper
 
@@ -30,4 +22,4 @@ The original valve-driver design was developed by the Electronics Workshop at th
 
 ## Citing the project
 
-For a description of the device in a manuscript, cite the tODD methods paper and link to both the [source repository](https://github.com/ackels-lab/tODD) and the [construction and operating manual](https://todd-construction-and-operating-manual.readthedocs.io/en/latest/). Add the final preprint or publication DOI when available.
+For a description of the device in a manuscript, cite the tODD methods paper and link to both the [source repository](https://github.com/ackels-lab/tODD) and the [construction and operating manual](https://todd-manual.readthedocs.io/). Add the final preprint or publication DOI when available.
